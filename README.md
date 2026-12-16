@@ -2,7 +2,7 @@
 
 **Physics-informed surrogate modeling and end-to-end optimization for multiwavelength metasurface design**
 
-[中文使用指南](readme/README.zh-CN.md) · [Simulation files](#open-the-simulation-files) · [Release preparation](readme/RELEASE.md)
+[中文使用指南](readme/README.zh-CN.md) · [Simulation files](#open-the-simulation-files)
 
 PMCF-Net predicts complex optical fields from the geometry of a metasurface unit cell and the incident wavelength. This repository implements the multispectral design workflow from the paper. It includes the frozen network, phase calibration, differentiable propagation, full-device adjoint correction and forward FDTD validation. The paper's five figures and the two final Lumerical projects accompany the code.
 
@@ -94,4 +94,4 @@ The multispectral objective uses the power collected by each full pixel, normali
 | [preopt](preopt/) | PMCF-Net weights, phase head, calibration coefficients and initial geometry parameters |
 | `report/` | Final multispectral and sparse RGGB FDTD projects, restored from Releases |
 | [figure](figure/) | [Fig. 1](figure/Fig1.svg) · [Fig. 2](figure/Fig2.svg) · [Fig. 3](figure/Fig3.svg) · [Fig. 4](figure/Fig4.svg) · [Fig. 5](figure/Fig5.svg) |
-| [readme](readme/) | Chinese usage guide and instructions for packaging the FSP files |
+| [readme](readme/) | Chinese usage guide |
