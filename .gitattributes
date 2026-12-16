@@ -1,0 +1,8 @@
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.svg -text
+*.pt binary
+*.pth binary
+*.fsp binary

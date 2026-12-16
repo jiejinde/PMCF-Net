@@ -1,0 +1,22 @@
+# FDTD projects are distributed via GitHub Releases.
+*.fsp
+*.fsp.part*
+/report/
+/runs/
+*.log
+*.jsonl
+*.npz
+*.npy
+*.h5
+*.tmp
+*.pt
+*.pth
+!/preopt/*.pt
+!/preopt/*.pth
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+# Install the PyTorch build for your hardware first. See README.md.
+torch==2.4.0
+numpy==1.24.3
+scipy==1.9.3
+matplotlib==3.2.2
+psutil==5.9.0
+# Optional coefficient refitting from an external RCWA dataset
+h5py==3.7.0
