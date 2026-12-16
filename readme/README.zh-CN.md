@@ -1,6 +1,6 @@
 # PMCF-Net 使用指南
 
-[English](../README.md) · [发布大文件](RELEASE.md)
+[English](../README.md)
 
 本项目配套论文 *Physics-informed surrogate modeling and end-to-end optimization for multiwavelength metasurface design*。代码实现多光谱超表面的端到端设计，附带论文的五张 SVG 插图和多光谱、稀疏 RGGB 两种器件的最终 FDTD 工程。
 
