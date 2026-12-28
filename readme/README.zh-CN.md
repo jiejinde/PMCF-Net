@@ -2,13 +2,13 @@
 
 [English](../README.md)
 
-本项目配套论文 *Physics-informed surrogate modeling and end-to-end optimization for multiwavelength metasurface design*。代码实现多光谱超表面的端到端设计，附带论文的五张 SVG 插图和多光谱、稀疏 RGGB 两种器件的最终 FDTD 工程。
+本项目配套论文 *Physics-informed surrogate modeling and end-to-end optimization for multiwavelength metasurface design*。代码实现多光谱超表面的端到端设计，附带论文的五张 PDF 插图和多光谱、稀疏 RGGB 两种器件的最终 FDTD 工程。
 
 ## 选择使用方式
 
 | 目的 | 所需文件 | 从哪里开始 |
 | --- | --- | --- |
-| 阅读论文插图 | [figure](../figure/) | 用浏览器或矢量绘图软件打开 SVG |
+| 阅读论文插图 | [figure](../figure/) | [图 1](../figure/1.pdf) · [图 2](../figure/2.pdf) · [图 3](../figure/3.pdf) · [图 4](../figure/4.pdf) · [图 5](../figure/5.pdf) |
 | 检查模型和梯度 | [code](../code/) 和 [preopt](../preopt/) | [安装与自检](#安装与自检) |
 | 运行多光谱优化 | 源码、权重、CUDA 和 Lumerical FDTD | [运行仿真与优化](#运行仿真与优化) |
 | 查看已有仿真 | 对应器件的 FSP 和 Lumerical FDTD | [下载并打开仿真工程](#下载并打开仿真工程) |
@@ -84,7 +84,7 @@ python code/fsp_files.py join --parts $parts --device rggb
 
 从探测器接收到的光功率出发，端到端设计可以把器件目标的梯度传回每个单元的几何变量。这样，超表面的设计同时考虑不同波长的复场响应、单元间耦合和传播过程。
 
-![论文图 1 所示的端到端设计流程](../figure/Fig1.svg)
+[图 1　端到端设计流程（PDF）](../figure/1.pdf)
 
 | 步骤 | 主要实现 | 作用 |
 | --- | --- | --- |
