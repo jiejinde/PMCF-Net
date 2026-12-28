@@ -6,7 +6,7 @@
 
 PMCF-Net predicts complex optical fields from the geometry of a metasurface unit cell and the incident wavelength. This repository implements the multispectral design workflow from the paper. It includes the frozen network, phase calibration, differentiable propagation, full-device adjoint correction and forward FDTD validation. The paper's five figures and the two final Lumerical projects accompany the code.
 
-![Design workflow from the paper](figure/Fig1.svg)
+[Fig. 1. End-to-end design workflow (PDF)](figure/1.pdf)
 
 ## Download and run a first check
 
@@ -93,5 +93,5 @@ The multispectral objective uses the power collected by each full pixel, normali
 | [code](code/) | Multispectral solver, network architecture, hybrid optimization and checks |
 | [preopt](preopt/) | PMCF-Net weights, phase head, calibration coefficients and initial geometry parameters |
 | `report/` | Final multispectral and sparse RGGB FDTD projects, restored from Releases |
-| [figure](figure/) | [Fig. 1](figure/Fig1.svg) · [Fig. 2](figure/Fig2.svg) · [Fig. 3](figure/Fig3.svg) · [Fig. 4](figure/Fig4.svg) · [Fig. 5](figure/Fig5.svg) |
+| [figure](figure/) | PDF figures · [Fig. 1](figure/1.pdf) · [Fig. 2](figure/2.pdf) · [Fig. 3](figure/3.pdf) · [Fig. 4](figure/4.pdf) · [Fig. 5](figure/5.pdf) |
 | [readme](readme/) | Chinese usage guide |
